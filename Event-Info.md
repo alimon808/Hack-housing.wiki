@@ -3,7 +3,7 @@ http://www.zillow.com/wikipages/Hack-Housing-Empowering-Smarter-Decisions-Contes
 
 Schedule
 **Friday, February 6th**
-6PM – Kick-off event registration opens
+*6PM – Kick-off event registration opens
 6:30PM – Welcome and intro (Zillow & UW)
 6:40PM – Fireside chat with Rich Barton, Zillow co-founder and Nick Sinai, former U.S. Deputy CTO at the White House
 7PM – Overview of housing problems by the Seattle Housing Authority
