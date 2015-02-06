@@ -1,7 +1,7 @@
-**HackPad  **
+**HackPad**  
 https://hackpad.com/Hack-Housing-Empowering-Smarter-Decisions-A-Weekend-Hackathon-DjlaDYpiygV#:h=Key-Links  
 
-**Open Data Exchange  **
+**Open Data Exchange**  
 http://opendata.stackexchange.com/  
 
 **Data Catalogs**  
@@ -18,5 +18,5 @@ King County
 http://data.kingcounty.gov  
 
 Washington State  
-data.wa.gov  
+http://data.wa.gov  
 
