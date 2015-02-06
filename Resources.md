@@ -11,7 +11,7 @@ http://hudegis.github.io/
 Socrata  
 http://dev.socrata.com/  
 
-Seattle Open Data
+Seattle Data  
 http://data.seattle.gov  
 
 King County  
