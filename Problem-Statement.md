@@ -78,3 +78,40 @@ limited to answering only these questions or addressing only these problems.
 * Zillow rent and sales data  
 * School district data  
 
+**For landlords seeking eligible tenants or PHAs seeking to recruit landlords to participate in the voucher program**  
+* How can I connect with potential tenants in my area?  
+* How can I advertise available units?  
+* How can PHAs identify areas or landlords to recruit for their voucher programs?  
+* What new rules and laws do I need to be aware of to make sure my community is in compliance with all federal and local requirements?  
+* What can I do to make my community more attractive to potential tenants?  
+
+**Relevant data sets:**  
+* HUD’s location affordability data  
+* HUD Assisted Multifamily Properties  
+* HUD Insured Multifamily Properties  
+* Assisted Housing - Public Housing Authorities  
+* Assisted Housing - Public Housing Developments  
+* Assisted Housing - Public Housing Buildings  
+* Fair Market Rents For The Section 8 Housing Assistance Payments Program  
+* Zillow rent  
+* Fair Market Rents For The Section 8 Housing Assistance Payments Program  
+* Local crime data  
+* General transit feed specifications (GTFS)  
+* Community amenities (grocery stores, retail, community centers. cultural and arts facilities, public libraries, post offices, schools, etc…)  
+* School district data  
+* U.S. Census data sets  
+
+**For first-time homebuyers**
+* What kind of assistance is available, through grants, low-cost loans, free counseling or public resource centers?
+* Do I qualify for federal or local aid or assistance?
+* How much home can I afford, based on my income and my family needs?
+* How do I find a home that meets my needs, within my budget, in an area that fits my priorities?
+
+**Relevant data sets:**
+* HUD’s location affordability data
+* Housing counseling agencies Down payment assistance programs
+* Local crime data
+* General transit feed specifications (GTFS)
+* Community amenities
+* Zillow rent and sales data
+* School district data
