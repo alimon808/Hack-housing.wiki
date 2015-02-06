@@ -1,5 +1,5 @@
 **HackPad**  
-https://hackpad.com/Hack-Housing-Empowering-Smarter-Decisions-A-Weekend-Hackathon-DjlaDYpiygV#:h=Key-Links  
+https://hack-housing.hackpad.com/Hack-Housing-Empowering-Smarter-Decisions-A-Weekend-Hackathon-bIV6BKqPoAY    
 
 **Open Data Exchange**  
 http://opendata.stackexchange.com/  
