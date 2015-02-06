@@ -56,4 +56,5 @@ Down payment Assistance Programs
 http://www.wshfc.org/buyers/downpayment.htm  
 http://www.housingsearchnw.com/  
 
-
+Seattle Housing Authority  
+http://www.seattlehousing.org/landlords/tenant/standards  
